@@ -5,23 +5,23 @@ class Mcpctl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mnemodoc/mcpctl/releases/download/v0.2.1/mcpctl-darwin-arm64"
-      sha256 "44fffc18e4f26d13a0d7460f6b99434e5c6a05da95a64cc8d292b5c377c7de23"
+      url "https://github.com/mnemodoc/mcpctl/releases/download/v0.3.0/mcpctl-darwin-arm64"
+      sha256 "c042a2ef6f859c01201ac5cfd38004e6feae86cad069d89bc169cc83fb8c4b09"
     end
     on_intel do
-      url "https://github.com/mnemodoc/mcpctl/releases/download/v0.2.1/mcpctl-darwin-amd64"
-      sha256 "50f0a2adddd3aaca31d82dfcefbfc3398548a6fcd3c0f2337db0d12d947aa07d"
+      url "https://github.com/mnemodoc/mcpctl/releases/download/v0.3.0/mcpctl-darwin-amd64"
+      sha256 "46512503aeae92ba63f405f5162aab5a9c40997f8a920376f078c59c3c3f2f66"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mnemodoc/mcpctl/releases/download/v0.2.1/mcpctl-linux-arm64"
-      sha256 "633be59860633d1682c5d662e74822ef06a017b24321ae2b80f9bc27cd05c10b"
+      url "https://github.com/mnemodoc/mcpctl/releases/download/v0.3.0/mcpctl-linux-arm64"
+      sha256 "ba90e89d19a4fad8cb5b613ac5e252352393dd0f12df0b03083a5b54b31f6f54"
     end
     on_intel do
-      url "https://github.com/mnemodoc/mcpctl/releases/download/v0.2.1/mcpctl-linux-amd64"
-      sha256 "4dfaf29969f55b305d46641731369e7e00a62fbdd7f72dcd87f6e865479b163d"
+      url "https://github.com/mnemodoc/mcpctl/releases/download/v0.3.0/mcpctl-linux-amd64"
+      sha256 "02c508fea400eb32d4b8e6b8532cb3be4b57fd51fd6839ac10d71cf9e2377ff1"
     end
   end
 
